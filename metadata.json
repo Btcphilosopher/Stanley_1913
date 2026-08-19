@@ -1,0 +1,6 @@
+{
+  "name": "Stanley 1913",
+  "description": "Premium consumer lifestyle app for Stanley 1913 drinkware, hydration, coffee, outdoor adventure, 3D customisation, community and everyday carry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
